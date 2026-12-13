@@ -1,1 +1,7 @@
 https://github.com/Cjohns9821/log-analyzer-final-project
+This is the final for Computer Systems. 
+The optimized variant wasn't quite successful. The baseline was, however. 
+The purpose of this final was to be able to document and read assembly analysis, while also running successfully a program meant to simulate various numbers to be 'crunched'.
+I worked on this in CodeSpaces, which may now that I think about it have been the main reason the optimized variation didn't run as intended. 
+To future me, I recommend writing more in Asembly as well. 
+It only was used for documentation purposes.

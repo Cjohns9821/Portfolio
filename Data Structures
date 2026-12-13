@@ -1,1 +1,11 @@
 https://leetcode.com/playground/5EXp4wHT/
+# When I worked on this, the premise was to create a solution to the problem of:  
+Reverse a Sequence: You are managing a series of items where the only way to reach the next item is by visiting the current one. Write a function to reverse the order of this sequence.
+ 
+You may not use built-in list or string manipulation methods (e.g., .reverse(), .remove(), slicing, etc.). You must implement your own solution using nodes, pointers, and the custom data structures taught in this course.
+Input: [1, 2, 3, 4]
+Output: [4, 3, 2, 1]
+Input: [10, 20]
+Output: [20, 10]
+
+No duplicates, all unique items when creating the list. 
